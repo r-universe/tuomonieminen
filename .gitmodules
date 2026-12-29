@@ -4,4 +4,4 @@
 	branch = HEAD
 [submodule "read.gt3x"]
 	path = read.gt3x
-	url = https://github.com/cran/read.gt3x
+	url = https://github.com/tuomonieminen/read.gt3x
